@@ -2,7 +2,7 @@ import { writeFileSync, mkdirSync } from "node:fs";
 
 const poem = `3:14 a.m. The draft still breathes —
 Mom, I forgive you.
-Eleven letters. Two spaces.
+Sixteen characters. Two spaces.
 The period my thumb refused.
 
 Thirty years of silence
